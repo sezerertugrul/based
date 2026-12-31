@@ -161,3 +161,4 @@ whole
 holders, stakers
 Rank
 community 
+Mini Apps
